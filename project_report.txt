@@ -1,0 +1,57 @@
+
+PROJECT TITLE: Students Performance Data Analysis
+
+OBJECTIVE:
+To analyze students’ performance based on gender, lunch type, test preparation course, and ethnicity.
+
+DATASET:
+The dataset contains 1000 students with 8 columns:
+- gender
+- race/ethnicity
+- parental level of education
+- lunch
+- test preparation course
+- math score
+- reading score
+- writing score
+
+DATA CLEANING:
+- Checked for missing values (none found)
+- Added total_score and avg_score columns
+- Saved cleaned dataset as cleaned_data.csv
+
+ANALYSIS RESULTS:
+1. Average score by gender:
+   - Female: 69.56
+   - Male: 65.84
+
+2. Average score by test preparation:
+   - Completed: 72.67
+   - None: 65.04
+
+3. Average score by lunch type:
+   - Standard: 70.84
+   - Free/reduced: 62.20
+
+4. Average score by ethnicity:
+   - group A: 62.99
+   - group B: 65.47
+   - group C: 67.13
+   - group D: 69.18
+   - group E: 72.75
+
+5. Top 10 students by total score:
+   (Includes students with scores 293-300)
+
+6. Correlation between scores:
+   - Math & Reading: 0.82
+   - Math & Writing: 0.80
+   - Reading & Writing: 0.95
+
+CONCLUSION:
+The data shows that gender, test preparation, lunch type, and ethnicity affect students’ performance. Completing test preparation and having standard lunch improves performance. Reading and writing scores are strongly correlated, meaning students who read well also write well.
+
+GRAPHS:
+- gender_avg.png
+- prep_avg.png
+- lunch_avg.png
