@@ -68,3 +68,4 @@ print("\nCorrelation between scores:\n", df[["math score","reading score","writi
 
 # 7) Save cleaned dataset
 df.to_csv("cleaned_data.csv", index=False)
+
